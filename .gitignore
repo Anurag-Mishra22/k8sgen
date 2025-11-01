@@ -1,0 +1,41 @@
+ # Build outputs
+k8sgen
+/bin/
+/dist/
+
+# Generated manifests from the CLI
+deployment-*.yaml
+pod-*.yaml
+service-*.yaml
+pvc-*.yaml
+secret-*.yaml
+ingress-*.yaml
+hpa-*.yaml
+configmap-*.yaml
+rbac-*.yaml
+namespace-*.yaml
+
+# Go build/test artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Dependency directories
+vendor/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# logs, temp
+*.log
+*.tmp
+EOF
